@@ -1,0 +1,114 @@
+{
+  "header": {
+    "type": "esummary",
+    "version": "0.3"
+  },
+  "result": {
+    "uids": [
+      "43240042",
+      "43019330",
+      "43171515"
+    ],
+    "43240042": {
+      "uid": "43240042",
+      "pubdate": "2027 Jan 1",
+      "epubdate": "2026 Dec 14",
+      "source": "Opt Lett",
+      "title": "Structural-thermal-optical performance (STOP) simulation of an 8 m diameter inflatable mirror.",
+      "volume": "52",
+      "issue": "1",
+      "pages": "201-204",
+      "lang": [
+        "eng"
+      ],
+      "issn": "0146-9592",
+      "pubtype": [
+        "Letter"
+      ],
+      "pubstatus": "256",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43240042"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1364/OL.623356"
+        },
+        {
+          "idtype": "pii",
+          "idtypen": 4,
+          "value": "623356"
+        }
+      ],
+      "fulljournalname": "Optics letters",
+      "sortpubdate": "2027/01/01 00:00"
+    },
+    "43019330": {
+      "uid": "43019330",
+      "pubdate": "2027 Jan",
+      "epubdate": "2026 Dec 21",
+      "source": "Mol Biol Cell",
+      "title": "Quantitative biophysical analysis of human septin hexamer and octamer self-assembly on model membranes.",
+      "volume": "38",
+      "issue": "1",
+      "pages": "ar6",
+      "lang": [
+        "eng"
+      ],
+      "issn": "1059-1524",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "pubstatus": "256",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43019330"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1091/mbc.E26-05-0210"
+        }
+      ],
+      "fulljournalname": "Molecular biology of the cell",
+      "sortpubdate": "2027/01/01 00:00"
+    },
+    "43171515": {
+      "uid": "43171515",
+      "pubdate": "2026 Dec 29",
+      "epubdate": "2026 Dec 11",
+      "source": "Proc Natl Acad Sci U S A",
+      "title": "Random hydrophobic-polar chains collapse and catalyze: Implications for origins of life.",
+      "volume": "123",
+      "issue": "52",
+      "pages": "e2624518123",
+      "lang": [
+        "eng"
+      ],
+      "issn": "0027-8424",
+      "pubtype": [
+        "Journal Article"
+      ],
+      "pubstatus": "256",
+      "articleids": [
+        {
+          "idtype": "pubmed",
+          "idtypen": 1,
+          "value": "43171515"
+        },
+        {
+          "idtype": "doi",
+          "idtypen": 3,
+          "value": "10.1073/pnas.2624518123"
+        }
+      ],
+      "fulljournalname": "Proceedings of the National Academy of Sciences of the United States of America",
+      "sortpubdate": "2026/12/29 00:00"
+    }
+  }
+}

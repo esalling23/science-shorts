@@ -1,0 +1,2264 @@
+{
+ "meta": {
+  "count": 8040,
+  "page": 1,
+  "per_page": 3
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/W7133488551",
+   "doi": "https://doi.org/10.1051/0004-6361/202659382",
+   "title": "The ESPRESSO Redshift Drift Experiment. III. The Third Epoch of QSO J052915.80-435152.0",
+   "display_name": "The ESPRESSO Redshift Drift Experiment. III. The Third Epoch of QSO J052915.80-435152.0",
+   "publication_year": 2026,
+   "publication_date": "2026-12-24",
+   "language": "en",
+   "type": "article",
+   "cited_by_count": 8,
+   "abstract_inverted_index": {
+    "The": [
+     0,
+     132,
+     165
+    ],
+    "Sandage-Loeb": [
+     1
+    ],
+    "(SL)": [
+     2
+    ],
+    "test": [
+     3
+    ],
+    "probes": [
+     4
+    ],
+    "cosmic": [
+     5
+    ],
+    "expansion": [
+     6
+    ],
+    "directly": [
+     7
+    ],
+    "by": [
+     8,
+     314
+    ],
+    "measuring": [
+     9,
+     40
+    ],
+    "the": [
+     10,
+     54,
+     59,
+     66,
+     79,
+     92,
+     96,
+     100,
+     112,
+     117,
+     121,
+     129,
+     156,
+     163,
+     226,
+     233,
+     236,
+     240,
+     252,
+     272,
+     276,
+     289,
+     311
+    ],
+    "redshift": [
+     11,
+     97,
+     202
+    ],
+    "drift": [
+     12,
+     98,
+     161
+    ],
+    "in": [
+     13,
+     17,
+     99,
+     116,
+     201,
+     204
+    ],
+    "quasar": [
+     14,
+     68
+    ],
+    "absorption": [
+     15,
+     305
+    ],
+    "features": [
+     16
+    ],
+    "a": [
+     18,
+     50,
+     181,
+     258,
+     295
+    ],
+    "model-independent": [
+     19
+    ],
+    "way.": [
+     20
+    ],
+    "In": [
+     21
+    ],
+    "this": [
+     22,
+     41,
+     284
+    ],
+    "series": [
+     23,
+     101
+    ],
+    "of": [
+     24,
+     39,
+     58,
+     62,
+     65,
+     108,
+     120,
+     126,
+     136,
+     158,
+     229,
+     271,
+     275
+    ],
+    "papers,": [
+     25
+    ],
+    "we": [
+     26,
+     245
+    ],
+    "have": [
+     27
+    ],
+    "launched": [
+     28
+    ],
+    "an": [
+     29
+    ],
+    "observational": [
+     30
+    ],
+    "campaign": [
+     31
+    ],
+    "to": [
+     32,
+     82,
+     146,
+     154,
+     239,
+     282,
+     316
+    ],
+    "assess": [
+     33
+    ],
+    "whether": [
+     34
+    ],
+    "current": [
+     35
+    ],
+    "instrumentation": [
+     36
+    ],
+    "is": [
+     37,
+     280
+    ],
+    "capable": [
+     38
+    ],
+    "effect": [
+     42
+    ],
+    "and": [
+     43,
+     56,
+     87,
+     90,
+     139,
+     144,
+     175
+    ],
+    "what": [
+     44
+    ],
+    "systematic": [
+     45,
+     221
+    ],
+    "effects": [
+     46,
+     222
+    ],
+    "might": [
+     47
+    ],
+    "interfere": [
+     48
+    ],
+    "with": [
+     49,
+     123,
+     170,
+     206,
+     298
+    ],
+    "detection.": [
+     51
+    ],
+    "We": [
+     52,
+     104,
+     286
+    ],
+    "report": [
+     53
+    ],
+    "observations": [
+     55,
+     64
+    ],
+    "analysis": [
+     57,
+     270
+    ],
+    "third": [
+     60
+    ],
+    "epoch": [
+     61
+    ],
+    "ESPRESSO": [
+     63,
+     109,
+     248
+    ],
+    "bright": [
+     67
+    ],
+    "J052915.80-435152.0": [
+     69
+    ],
+    "(SB2,": [
+     70
+    ],
+    "z_": [
+     71
+    ],
+    "\u030am": [
+     72,
+     198,
+     217
+    ],
+    "em": [
+     73
+    ],
+    "=": [
+     74
+    ],
+    "3.962,": [
+     75
+    ],
+    "i=16.071": [
+     76
+    ],
+    "mag),": [
+     77
+    ],
+    "extending": [
+     78
+    ],
+    "temporal": [
+     80
+    ],
+    "baseline": [
+     81
+    ],
+    "sim2": [
+     83
+    ],
+    "years,": [
+     84
+    ],
+    "assessing": [
+     85
+    ],
+    "systematics": [
+     86
+    ],
+    "measurement": [
+     88,
+     166
+    ],
+    "procedures,": [
+     89
+    ],
+    "providing": [
+     91
+    ],
+    "tightest": [
+     93
+    ],
+    "constraints": [
+     94
+    ],
+    "on": [
+     95,
+     152,
+     254
+    ],
+    "so": [
+     102
+    ],
+    "far.": [
+     103
+    ],
+    "acquired": [
+     105
+    ],
+    "9.5": [
+     106
+    ],
+    "hours": [
+     107,
+     114
+    ],
+    "observations,": [
+     110
+    ],
+    "complementing": [
+     111
+    ],
+    "12": [
+     113
+    ],
+    "presented": [
+     115
+    ],
+    "first": [
+     118,
+     264
+    ],
+    "paper": [
+     119
+    ],
+    "series,": [
+     122
+    ],
+    "one": [
+     124
+    ],
+    "year": [
+     125
+    ],
+    "separation": [
+     127
+    ],
+    "from": [
+     128,
+     235,
+     294
+    ],
+    "second": [
+     130
+    ],
+    "epoch.": [
+     131
+    ],
+    "complete": [
+     133,
+     241
+    ],
+    "dataset,": [
+     134
+    ],
+    "composed": [
+     135
+    ],
+    "three": [
+     137
+    ],
+    "separate": [
+     138
+    ],
+    "independent": [
+     140,
+     172
+    ],
+    "epochs,": [
+     141
+    ],
+    "was": [
+     142,
+     167
+    ],
+    "analysed": [
+     143
+    ],
+    "compared": [
+     145
+    ],
+    "spline-based": [
+     147
+    ],
+    "\u0142ya": [
+     148
+    ],
+    "forest": [
+     149
+    ],
+    "models": [
+     150
+    ],
+    "calibrated": [
+     151
+    ],
+    "simulations,": [
+     153
+    ],
+    "measure": [
+     155
+    ],
+    "presence": [
+     157
+    ],
+    "any": [
+     159
+    ],
+    "velocity": [
+     160
+    ],
+    "among": [
+     162
+    ],
+    "spectra.": [
+     164
+    ],
+    "carried": [
+     168
+    ],
+    "out": [
+     169
+    ],
+    "two": [
+     171
+    ],
+    "methods,": [
+     173
+    ],
+    "pixel-by-pixel": [
+     174
+    ],
+    "likelihood": [
+     176
+    ],
+    "correlation.": [
+     177
+    ],
+    "Both": [
+     178
+    ],
+    "approaches": [
+     179
+    ],
+    "give": [
+     180
+    ],
+    "consistent": [
+     182
+    ],
+    "null": [
+     183
+    ],
+    "result,": [
+     184
+    ],
+    "dot": [
+     185,
+     194
+    ],
+    "v": [
+     186,
+     214
+    ],
+    "\u2248": [
+     187,
+     191
+    ],
+    "-3.5": [
+     188
+    ],
+    "\u00b1": [
+     189
+    ],
+    "3.6": [
+     190
+    ],
+    "(-5.3": [
+     192
+    ],
+    "(or": [
+     193
+    ],
+    "z": [
+     195
+    ],
+    "10^": [
+     196
+    ],
+    "-8": [
+     197
+    ],
+    "yr^": [
+     199
+    ],
+    "-1": [
+     200
+    ],
+    "space),": [
+     203
+    ],
+    "agreement": [
+     205
+    ],
+    "Lambda": [
+     207
+    ],
+    "Cold": [
+     208
+    ],
+    "Dark": [
+     209
+    ],
+    "Matter": [
+     210
+    ],
+    "(\u0142cdm)": [
+     211
+    ],
+    "expectations": [
+     212
+    ],
+    "(dot": [
+     213
+    ],
+    "_": [
+     215
+    ],
+    "\u039b": [
+     216
+    ],
+    "CDM": [
+     218
+    ],
+    "(z=3.57)=-0.41": [
+     219
+    ],
+    "\u0327msyr),": [
+     220
+    ],
+    "remain": [
+     223
+    ],
+    "subdominant": [
+     224
+    ],
+    "at": [
+     225
+    ],
+    "present": [
+     227
+    ],
+    "level": [
+     228
+    ],
+    "noise.": [
+     230
+    ],
+    "By": [
+     231
+    ],
+    "extrapolating": [
+     232
+    ],
+    "results": [
+     234
+    ],
+    "observed": [
+     237
+    ],
+    "sightline": [
+     238
+    ],
+    "QUBRICS": [
+     242,
+     277
+    ],
+    "Golden": [
+     243,
+     278
+    ],
+    "Sample,": [
+     244
+    ],
+    "show": [
+     246,
+     287
+    ],
+    "that": [
+     247,
+     288
+    ],
+    "alone": [
+     249
+    ],
+    "could": [
+     250,
+     309
+    ],
+    "detect": [
+     251
+    ],
+    "signal": [
+     253
+    ],
+    "century": [
+     255
+    ],
+    "timescales,": [
+     256
+    ],
+    "while": [
+     257
+    ],
+    "joint": [
+     259
+    ],
+    "ESPRESSO+ANDES": [
+     260
+    ],
+    "programme": [
+     261
+    ],
+    "would": [
+     262,
+     291
+    ],
+    "reach": [
+     263
+    ],
+    "detection": [
+     265
+    ],
+    "before": [
+     266
+    ],
+    "2080.": [
+     267
+    ],
+    "A": [
+     268
+    ],
+    "future": [
+     269
+    ],
+    "other": [
+     273
+    ],
+    "quasars": [
+     274
+    ],
+    "Sample": [
+     279
+    ],
+    "required": [
+     281
+    ],
+    "improve": [
+     283
+    ],
+    "estimate.": [
+     285
+    ],
+    "program": [
+     290
+    ],
+    "greatly": [
+     292
+    ],
+    "benefit": [
+     293
+    ],
+    "complementary": [
+     296
+    ],
+    "effort": [
+     297
+    ],
+    "radio": [
+     299
+    ],
+    "facilities": [
+     300
+    ],
+    "targeting": [
+     301
+    ],
+    "low-z": [
+     302
+    ],
+    "21": [
+     303
+    ],
+    "cm": [
+     304
+    ],
+    "lines.": [
+     306
+    ],
+    "Such": [
+     307
+    ],
+    "synergy": [
+     308
+    ],
+    "reduce": [
+     310
+    ],
+    "experiments'": [
+     312
+    ],
+    "timeline": [
+     313
+    ],
+    "up": [
+     315
+    ],
+    "\u223c": [
+     317
+    ],
+    "10": [
+     318
+    ],
+    "years.": [
+     319
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W7167723844",
+   "doi": "https://doi.org/10.1051/0004-6361/202661837",
+   "title": "BlackTHUNDER reveals a massive filament around a compact active galactic nucleus at z\u22435.23",
+   "display_name": "BlackTHUNDER reveals a massive filament around a compact active galactic nucleus at z\u22435.23",
+   "publication_year": 2026,
+   "publication_date": "2026-12-24",
+   "language": "en",
+   "type": "article",
+   "cited_by_count": 2,
+   "abstract_inverted_index": {
+    "Despite": [
+     0
+    ],
+    "the": [
+     1,
+     16,
+     34,
+     40,
+     48,
+     60,
+     118,
+     130,
+     133,
+     188,
+     205,
+     211,
+     222,
+     241,
+     251,
+     266,
+     287,
+     300
+    ],
+    "growing": [
+     2
+    ],
+    "number": [
+     3,
+     306
+    ],
+    "of": [
+     4,
+     37,
+     59,
+     85,
+     132,
+     151,
+     179,
+     265,
+     292,
+     308
+    ],
+    "compact": [
+     5,
+     51,
+     288,
+     309
+    ],
+    "broad-line": [
+     6
+    ],
+    "(BL)": [
+     7
+    ],
+    "active": [
+     8
+    ],
+    "galactic": [
+     9
+    ],
+    "nuclei": [
+     10
+    ],
+    "(AGNs)": [
+     11
+    ],
+    "at": [
+     12,
+     54,
+     88,
+     129,
+     228
+    ],
+    "z,$>$,4": [
+     13
+    ],
+    "discovered": [
+     14
+    ],
+    "by": [
+     15,
+     70,
+     204
+    ],
+    "James": [
+     17
+    ],
+    "Webb": [
+     18
+    ],
+    "Space": [
+     19
+    ],
+    "Telescope": [
+     20
+    ],
+    "(JWST),": [
+     21
+    ],
+    "their": [
+     22,
+     248
+    ],
+    "formation": [
+     23,
+     105
+    ],
+    "and": [
+     24,
+     68,
+     103,
+     122,
+     274
+    ],
+    "evolution": [
+     25,
+     269
+    ],
+    "remain": [
+     26
+    ],
+    "poorly": [
+     27
+    ],
+    "understood.": [
+     28
+    ],
+    "In": [
+     29
+    ],
+    "this": [
+     30,
+     137
+    ],
+    "paper,": [
+     31
+    ],
+    "we": [
+     32
+    ],
+    "investigate": [
+     33
+    ],
+    "large-scale": [
+     35,
+     113
+    ],
+    "environment": [
+     36
+    ],
+    "relation,": [
+     38
+    ],
+    "while": [
+     39
+    ],
+    "black": [
+     41
+    ],
+    "hole": [
+     42
+    ],
+    "(BH)": [
+     43
+    ],
+    "appears": [
+     44
+    ],
+    "overmassive": [
+     45
+    ],
+    "compared": [
+     46
+    ],
+    "to": [
+     47,
+     79,
+     159,
+     171,
+     214,
+     247,
+     256
+    ],
+    "M_": [
+     49,
+     180,
+     190
+    ],
+    "a": [
+     50,
+     80,
+     92,
+     111,
+     152,
+     156,
+     176,
+     236,
+     294
+    ],
+    "BL": [
+     52,
+     289
+    ],
+    "AGN": [
+     53,
+     290
+    ],
+    "z=5.229": [
+     55
+    ],
+    "observed": [
+     56
+    ],
+    "as": [
+     57,
+     235
+    ],
+    "part": [
+     58
+    ],
+    "JWST": [
+     61
+    ],
+    "NIRSpec": [
+     62
+    ],
+    "integral-field": [
+     63
+    ],
+    "unit": [
+     64
+    ],
+    "Large": [
+     65
+    ],
+    "Program": [
+     66
+    ],
+    "BlackTHUNDER": [
+     67
+    ],
+    "complemented": [
+     69
+    ],
+    "deep": [
+     71
+    ],
+    "multi-band": [
+     72
+    ],
+    "NIRCam": [
+     73
+    ],
+    "imaging.": [
+     74
+    ],
+    "lies": [
+     75
+    ],
+    "in": [
+     76,
+     95,
+     213,
+     258,
+     305
+    ],
+    "close": [
+     77
+    ],
+    "proximity": [
+     78
+    ],
+    "12": [
+     81
+    ],
+    "kpc-long": [
+     82
+    ],
+    "filament": [
+     83,
+     206
+    ],
+    "composed": [
+     84
+    ],
+    "multiple": [
+     86,
+     252
+    ],
+    "sources": [
+     87,
+     253
+    ],
+    "z": [
+     89
+    ],
+    "-M_": [
+     90
+    ],
+    "spanning": [
+     91
+    ],
+    "remarkable": [
+     93
+    ],
+    "range": [
+     94
+    ],
+    "stellar": [
+     96
+    ],
+    "masses": [
+     97
+    ],
+    "(M_\u22c6=0.8-14": [
+     98
+    ],
+    "gas": [
+     99
+    ],
+    "phase": [
+     100,
+     297
+    ],
+    "metallicities": [
+     101
+    ],
+    "(12,$+$,log,(O/H),$=$,7.6,--,8.5),": [
+     102
+    ],
+    "star": [
+     104
+    ],
+    "rates": [
+     106
+    ],
+    "(SFR,$=$,0.4,--,5": [
+     107
+    ],
+    "The": [
+     108,
+     199
+    ],
+    "kinematics": [
+     109
+    ],
+    "reveals": [
+     110
+    ],
+    "smooth": [
+     112
+    ],
+    "velocity": [
+     114,
+     162
+    ],
+    "gradient": [
+     115,
+     163
+    ],
+    "centred": [
+     116
+    ],
+    "on": [
+     117
+    ],
+    "massive": [
+     119,
+     139
+    ],
+    "(M_\u22c6": [
+     120
+    ],
+    "_": [
+     121
+    ],
+    "metal-rich": [
+     123
+    ],
+    "(Z": [
+     124
+    ],
+    "=5.2^": [
+     125
+    ],
+    "Z_\u2299)": [
+     126
+    ],
+    "system": [
+     127
+    ],
+    "residing": [
+     128
+    ],
+    "centre": [
+     131
+    ],
+    "galaxy": [
+     134
+    ],
+    "group.": [
+     135
+    ],
+    "For": [
+     136
+    ],
+    "central": [
+     138
+    ],
+    "system,": [
+     140
+    ],
+    "only": [
+     141
+    ],
+    "2.4": [
+     142
+    ],
+    "kpc": [
+     143
+    ],
+    "(projected)": [
+     144
+    ],
+    "from": [
+     145,
+     240
+    ],
+    "auroral-line": [
+     146
+    ],
+    "diagnostics": [
+     147
+    ],
+    "provide": [
+     148
+    ],
+    "possible": [
+     149
+    ],
+    "evidence": [
+     150
+    ],
+    "second": [
+     153
+    ],
+    "AGN.": [
+     154
+    ],
+    "exhibits": [
+     155
+    ],
+    "shallow": [
+     157
+    ],
+    "(-30": [
+     158
+    ],
+    "$+20$": [
+     160
+    ],
+    "\u0328ms)": [
+     161
+    ],
+    "that": [
+     164,
+     286
+    ],
+    "is": [
+     165,
+     207
+    ],
+    "consistent": [
+     166,
+     186,
+     298
+    ],
+    "with": [
+     167,
+     187,
+     299,
+     303,
+     313
+    ],
+    "disk": [
+     168
+    ],
+    "rotation": [
+     169
+    ],
+    "according": [
+     170
+    ],
+    "dynamical": [
+     172,
+     177
+    ],
+    "modelling.": [
+     173
+    ],
+    "We": [
+     174
+    ],
+    "derived": [
+     175
+    ],
+    "mass": [
+     178
+    ],
+    "\u030am": [
+     181,
+     191,
+     193,
+     195
+    ],
+    "dyn": [
+     182,
+     194
+    ],
+    "+3.1": [
+     183
+    ],
+    "-1.9": [
+     184
+    ],
+    "10^9": [
+     185
+    ],
+    "local": [
+     189
+    ],
+    "BH": [
+     192,
+     196,
+     212,
+     238
+    ],
+    "-M_\u22c6": [
+     197
+    ],
+    "one.": [
+     198
+    ],
+    "Lyman-Werner": [
+     200
+    ],
+    "radiation": [
+     201
+    ],
+    "field": [
+     202
+    ],
+    "produced": [
+     203
+    ],
+    "too": [
+     208
+    ],
+    "weak": [
+     209
+    ],
+    "for": [
+     210
+    ],
+    "have": [
+     215,
+     226
+    ],
+    "formed": [
+     216
+    ],
+    "recently": [
+     217
+    ],
+    "via": [
+     218
+    ],
+    "direct": [
+     219
+    ],
+    "collapse.": [
+     220
+    ],
+    "However,": [
+     221
+    ],
+    "required": [
+     223
+    ],
+    "conditions": [
+     224
+    ],
+    "may": [
+     225
+    ],
+    "existed": [
+     227
+    ],
+    "earlier": [
+     229
+    ],
+    "epochs,": [
+     230
+    ],
+    "or": [
+     231
+    ],
+    "alternative": [
+     232
+    ],
+    "scenarios,": [
+     233
+    ],
+    "such": [
+     234
+    ],
+    "recoiling": [
+     237
+    ],
+    "ejected": [
+     239
+    ],
+    "filament,": [
+     242
+    ],
+    "are": [
+     243,
+     254
+    ],
+    "also": [
+     244,
+     261
+    ],
+    "plausible.": [
+     245
+    ],
+    "Owing": [
+     246
+    ],
+    "small": [
+     249
+    ],
+    "separations,": [
+     250
+    ],
+    "expected": [
+     255
+    ],
+    "coalesce": [
+     257
+    ],
+    "150-440": [
+     259
+    ],
+    "Myr,": [
+     260
+    ],
+    "motivating": [
+     262
+    ],
+    "an": [
+     263
+    ],
+    "exploration": [
+     264
+    ],
+    "system's": [
+     267
+    ],
+    "future": [
+     268
+    ],
+    "through": [
+     270
+    ],
+    "toy": [
+     271
+    ],
+    "model": [
+     272
+    ],
+    "extrapolations": [
+     273
+    ],
+    "numerical": [
+     275
+    ],
+    "simulations.": [
+     276
+    ],
+    "Although": [
+     277
+    ],
+    "robust": [
+     278
+    ],
+    "constraints": [
+     279
+    ],
+    "cannot": [
+     280
+    ],
+    "be": [
+     281
+    ],
+    "placed,": [
+     282
+    ],
+    "our": [
+     283
+    ],
+    "analysis": [
+     284
+    ],
+    "suggests": [
+     285
+    ],
+    "appearance": [
+     291
+    ],
+    "represents": [
+     293
+    ],
+    "transient": [
+     295
+    ],
+    "evolutionary": [
+     296
+    ],
+    "apparent": [
+     301
+    ],
+    "decline": [
+     302
+    ],
+    "redshift": [
+     304
+    ],
+    "density": [
+     307
+    ],
+    "red": [
+     310
+    ],
+    "AGNs": [
+     311
+    ],
+    "identified": [
+     312
+    ],
+    "JWST.": [
+     314
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W7213947687",
+   "doi": "https://doi.org/10.1051/0004-6361/202663142",
+   "title": "Combining astrometry with pulsar timing: The first joint analysis of very low frequency gravitational waves. Astrometry and pulsar timing for low-frequency GWs",
+   "display_name": "Combining astrometry with pulsar timing: The first joint analysis of very low frequency gravitational waves. Astrometry and pulsar timing for low-frequency GWs",
+   "publication_year": 2026,
+   "publication_date": "2026-12-24",
+   "language": "en",
+   "type": "article",
+   "cited_by_count": 4,
+   "abstract_inverted_index": {
+    "The": [
+     0,
+     234,
+     251
+    ],
+    "regime": [
+     1,
+     78
+    ],
+    "of": [
+     2,
+     20,
+     108,
+     112,
+     176,
+     195,
+     217,
+     225,
+     253,
+     279
+    ],
+    "picohertz": [
+     3,
+     210
+    ],
+    "to": [
+     4,
+     41,
+     62,
+     102,
+     148,
+     203,
+     261,
+     289
+    ],
+    "sub-nanohertz": [
+     5,
+     299
+    ],
+    "gravitational": [
+     6,
+     68
+    ],
+    "waves": [
+     7,
+     69
+    ],
+    "remains": [
+     8
+    ],
+    "largely": [
+     9
+    ],
+    "unexplored": [
+     10
+    ],
+    "but": [
+     11
+    ],
+    "is": [
+     12,
+     287
+    ],
+    "crucial": [
+     13
+    ],
+    "for": [
+     14,
+     26,
+     64,
+     134,
+     153,
+     298
+    ],
+    "mapping": [
+     15
+    ],
+    "the": [
+     16,
+     48,
+     76,
+     130,
+     149,
+     158,
+     163,
+     181,
+     193,
+     200,
+     209,
+     242,
+     272,
+     280,
+     291
+    ],
+    "early": [
+     17
+    ],
+    "in-spiral": [
+     18
+    ],
+    "stage": [
+     19
+    ],
+    "supermassive": [
+     21
+    ],
+    "black": [
+     22
+    ],
+    "hole": [
+     23
+    ],
+    "binaries": [
+     24,
+     74
+    ],
+    "and": [
+     25,
+     31,
+     36,
+     65,
+     98,
+     125,
+     140,
+     240,
+     276
+    ],
+    "probing": [
+     27
+    ],
+    "early-Universe": [
+     28
+    ],
+    "physics.": [
+     29
+    ],
+    "Astrometry": [
+     30
+    ],
+    "pulsar": [
+     32,
+     60
+    ],
+    "timing": [
+     33,
+     61
+    ],
+    "offer": [
+     34
+    ],
+    "orthogonal": [
+     35,
+     254
+    ],
+    "deeply": [
+     37
+    ],
+    "complementary": [
+     38
+    ],
+    "secular": [
+     39
+    ],
+    "observables": [
+     40,
+     255
+    ],
+    "investigate": [
+     42
+    ],
+    "this": [
+     43,
+     284
+    ],
+    "frequency": [
+     44,
+     224
+    ],
+    "band.": [
+     45
+    ],
+    "We": [
+     46,
+     92,
+     170
+    ],
+    "present": [
+     47
+    ],
+    "first": [
+     49
+    ],
+    "joint": [
+     50,
+     182,
+     187,
+     285
+    ],
+    "data": [
+     51
+    ],
+    "analysis": [
+     52,
+     183
+    ],
+    "combining": [
+     53
+    ],
+    "real": [
+     54
+    ],
+    "astrometric": [
+     55
+    ],
+    "proper": [
+     56,
+     105
+    ],
+    "motions": [
+     57
+    ],
+    "with": [
+     58,
+     162,
+     271
+    ],
+    "binary": [
+     59,
+     115
+    ],
+    "search": [
+     63
+    ],
+    "constrain": [
+     66
+    ],
+    "continuous": [
+     67
+    ],
+    "(CWs)": [
+     70
+    ],
+    "sourced": [
+     71
+    ],
+    "by": [
+     72,
+     246
+    ],
+    "these": [
+     73
+    ],
+    "in": [
+     75,
+     180,
+     208
+    ],
+    "ultralow-frequency": [
+     77
+    ],
+    "(10^": [
+     79
+    ],
+    "-12": [
+     80
+    ],
+    ",": [
+     81,
+     89,
+     232
+    ],
+    "\u0142e": [
+     82,
+     86,
+     219
+    ],
+    "f_": [
+     83,
+     226
+    ],
+    "Hz": [
+     84,
+     91,
+     250
+    ],
+    "GW": [
+     85
+    ],
+    "10^": [
+     87,
+     227,
+     248,
+     294
+    ],
+    "-9": [
+     88
+    ],
+    ").": [
+     90
+    ],
+    "employed": [
+     93
+    ],
+    "a": [
+     94,
+     142,
+     177,
+     196,
+     213,
+     222
+    ],
+    "Bayesian": [
+     95
+    ],
+    "model": [
+     96
+    ],
+    "selection": [
+     97
+    ],
+    "upper-limit": [
+     99,
+     296
+    ],
+    "estimation": [
+     100
+    ],
+    "framework": [
+     101,
+     286
+    ],
+    "combine": [
+     103
+    ],
+    "apparent": [
+     104
+    ],
+    "motion": [
+     106
+    ],
+    "displacements": [
+     107
+    ],
+    "\u223c": [
+     109
+    ],
+    "1.5": [
+     110
+    ],
+    "_b)": [
+     111
+    ],
+    "11": [
+     113
+    ],
+    "high-precision": [
+     114
+    ],
+    "pulsars.": [
+     116
+    ],
+    "To": [
+     117
+    ],
+    "prevent": [
+     118
+    ],
+    "spurious": [
+     119
+    ],
+    "detections,": [
+     120
+    ],
+    "we": [
+     121,
+     128,
+     198
+    ],
+    "heavily": [
+     122
+    ],
+    "modeled": [
+     123
+    ],
+    "instrumental": [
+     124
+    ],
+    "astrophysical": [
+     126
+    ],
+    "systematics:": [
+     127
+    ],
+    "propagated": [
+     129
+    ],
+    "Galactic": [
+     131
+    ],
+    "potential": [
+     132
+    ],
+    "uncertainty": [
+     133
+    ],
+    "pulsars": [
+     135
+    ],
+    "via": [
+     136
+    ],
+    "Monte": [
+     137
+    ],
+    "Carlo": [
+     138
+    ],
+    "simulations": [
+     139
+    ],
+    "performed": [
+     141
+    ],
+    "vector": [
+     143
+    ],
+    "spherical": [
+     144
+    ],
+    "harmonics": [
+     145
+    ],
+    "decomposition": [
+     146
+    ],
+    "up": [
+     147
+    ],
+    "octupole": [
+     150
+    ],
+    "order": [
+     151
+    ],
+    "(ell=3)": [
+     152
+    ],
+    "quasars.": [
+     154
+    ],
+    "10^6": [
+     155
+    ],
+    "quasars": [
+     156
+    ],
+    "from": [
+     157,
+     266
+    ],
+    "Gaia": [
+     159,
+     282
+    ],
+    "CRF3": [
+     160
+    ],
+    "catalog": [
+     161
+    ],
+    "line-of-sight": [
+     164
+    ],
+    "orbital": [
+     165
+    ],
+    "period": [
+     166
+    ],
+    "derivatives": [
+     167
+    ],
+    "(dot": [
+     168
+    ],
+    "P": [
+     169
+    ],
+    "found": [
+     171
+    ],
+    "no": [
+     172
+    ],
+    "statistically": [
+     173
+    ],
+    "significant": [
+     174
+    ],
+    "evidence": [
+     175
+    ],
+    "CW": [
+     178,
+     206
+    ],
+    "signal": [
+     179
+    ],
+    "(\u0142n": [
+     184
+    ],
+    "_": [
+     185
+    ],
+    "B": [
+     186
+    ],
+    "=": [
+     188,
+     230
+    ],
+    "-0.42": [
+     189
+    ],
+    "\u00b1": [
+     190
+    ],
+    "0.03).": [
+     191
+    ],
+    "In": [
+     192
+    ],
+    "absence": [
+     194
+    ],
+    "detection,": [
+     197
+    ],
+    "set": [
+     199
+    ],
+    "tightest": [
+     201
+    ],
+    "constraints": [
+     202
+    ],
+    "date": [
+     204
+    ],
+    "on": [
+     205
+    ],
+    "strain": [
+     207
+    ],
+    "band,": [
+     211
+    ],
+    "yielding": [
+     212
+    ],
+    "95%": [
+     214
+    ],
+    "upper": [
+     215,
+     244
+    ],
+    "limit": [
+     216
+    ],
+    "h_0": [
+     218,
+     292
+    ],
+    "6.4": [
+     220
+    ],
+    "at": [
+     221
+    ],
+    "reference": [
+     223
+    ],
+    "-11": [
+     228,
+     295
+    ],
+    "ref": [
+     229
+    ],
+    "4": [
+     231
+    ],
+    ".": [
+     233
+    ],
+    "combined": [
+     235
+    ],
+    "dataset": [
+     236
+    ],
+    "achieves": [
+     237
+    ],
+    "full-sky": [
+     238
+    ],
+    "coverage": [
+     239
+    ],
+    "improves": [
+     241
+    ],
+    "single-dataset": [
+     243
+    ],
+    "limits": [
+     245
+    ],
+    "20%--30%.": [
+     247
+    ],
+    "-10": [
+     249
+    ],
+    "combination": [
+     252
+    ],
+    "successfully": [
+     256
+    ],
+    "breaks": [
+     257
+    ],
+    "spatial": [
+     258
+    ],
+    "degeneracies": [
+     259
+    ],
+    "intrinsic": [
+     260
+    ],
+    "isolated": [
+     262
+    ],
+    "searches.": [
+     263
+    ],
+    "Furthermore,": [
+     264
+    ],
+    "forecasts": [
+     265
+    ],
+    "injection": [
+     267
+    ],
+    "recovery": [
+     268
+    ],
+    "indicate": [
+     269
+    ],
+    "that": [
+     270
+    ],
+    "extended": [
+     273
+    ],
+    "temporal": [
+     274
+    ],
+    "baseline": [
+     275
+    ],
+    "reduced": [
+     277
+    ],
+    "uncertainties": [
+     278
+    ],
+    "upcoming": [
+     281
+    ],
+    "DR4,": [
+     283
+    ],
+    "poised": [
+     288
+    ],
+    "break": [
+     290
+    ],
+    "<": [
+     293
+    ],
+    "barrier": [
+     297
+    ],
+    "CWs.": [
+     300
+    ]
+   }
+  }
+ ]
+}

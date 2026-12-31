@@ -1,0 +1,91 @@
+$ bun test
+bun test v1.3.14 (0d9b296a)
+
+src/modules/providers/media.test.ts:
+wikimedia: image search "octopus" returned 5 results, 2 with an allowed license and size
+wikimedia: video search "octopus" returned 10 results, 10 with an allowed license and size
+wikimedia: image search "octopus" returned 10 results, 10 with an allowed license and size
+wikimedia: video search "octopus" returned 1 results, 1 with an allowed license and size
+wikimedia: image search "octopus" returned 10 results, 10 with an allowed license and size
+wikimedia: video search "octopus" returned 10 results, 10 with an allowed license and size
+wikimedia: image search "octopus" returned 0 results, 0 with an allowed license and size
+wikimedia: image search "octopus" returned 1 results, 1 with an allowed license and size
+wikimedia: image search "octopus" returned 1 results, 1 with an allowed license and size
+wikimedia: image search "octopus" returned 1 results, 1 with an allowed license and size
+wikimedia: image search "octopus" returned 1 results, 0 with an allowed license and size
+wikimedia: image search "octopus" returned 1 results, 1 with an allowed license and size
+wikimedia: image search "octopus" returned 1 results, 1 with an allowed license and size
+wikimedia: image search "octopus" returned 1 results, 1 with an allowed license and size
+wikimedia: image search "octopus" returned 1 results, 1 with an allowed license and size
+wikimedia: image search "octopus" returned 1 results, 1 with an allowed license and size
+wikimedia: could not update "octopus", so older saved results are used: wikimedia request to https://example.org/search failed with status 500
+wikimedia: image search "octopus" returned 1 results, 1 with an allowed license and size
+wikimedia: image search "octopus" returned 1 results, 1 with an allowed license and size
+wikimedia: image search "octopus" returned 1 results, 1 with an allowed license and size
+wikimedia: image search "squid" returned 1 results, 1 with an allowed license and size
+wikimedia: image search "octopus" returned 1 results, 1 with an allowed license and size
+wikimedia: image search "octopus" returned 1 results, 1 with an allowed license and size
+wikimedia: video search "octopus" returned 4 results, 2 with an allowed license and size
+wikimedia: image search "octopus" returned 0 results, 0 with an allowed license and size
+wikimedia: video search "octopus" returned 0 results, 0 with an allowed license and size
+wikimedia: image search "octopus" returned 0 results, 0 with an allowed license and size
+wikimedia: video search "octopus" returned 1 results, 1 with an allowed license and size
+wikimedia: image search "octopus" returned 0 results, 0 with an allowed license and size
+pixabay: video search "octopus" returned 1 results, 1 with an allowed license and size
+pixabay: image search "octopus" returned 1 results, 1 with an allowed license and size
+coverr: video search "octopus" returned 2 results, 2 with an allowed license and size
+nasa: video search "octopus" returned 2 results, 1 with an allowed license and size
+nasa: image search "octopus" returned 0 results, 0 with an allowed license and size
+inaturalist: image search "bat" returned 60 results, 60 with an allowed license and size
+290 |       if (url.pathname.endsWith('/observations')) return { body: { results: [{ user: { login: 'ana', name: null }, taxon: bats, photos: [photo(1, 'cc-by-nc'), photo(2, 'cc-by'), photo(3, null)] }] } };
+291 |       const butterflies = { id: 47224, name: 'Papilionoidea', preferred_common_name: 'Butterflies', matched_term: 'bataflae', rank_level: 33 };
+292 |       return { body: { results: url.searchParams.get('q') === 'bats' ? [butterflies, bats] : [butterflies] } };
+293 |     });
+294 |     const found = await new INaturalistProvider(settings, new LocalDataset(await temporaryDir())).search(organismSearch);
+295 |     expect(calls.at(-1)?.searchParams.get('taxon_id')).toBe('40268');
+                                                             ^
+error: expect(received).toBe(expected)
+
+Expected: "40268"
+Received: undefined
+
+      at <anonymous> (/Users/eronsalling/Developer/ESTech/science-shorts/src/modules/providers/media.test.ts:295:56)
+(fail) inaturalist > the API fallback accepts only exact names and checks the license of each photo [639.17ms]
+inaturalist: image search "giant pacific octopus" returned 60 results, 60 with an allowed license and size
+340 |     expect(await dataset.findPhotos('giant pacific octopus')).toHaveLength(1);
+341 | 
+342 |     const { settings, calls } = await setup(() => ({ body: {} }));
+343 |     const found = await new INaturalistProvider(settings, dataset).search({ ...search, organism: 'Giant Pacific Octopus' });
+344 |     // The photo file on AWS uses the extension exactly as the export writes it.
+345 |     expect(found[0]?.url).toBe('https://inaturalist-open-data.s3.amazonaws.com/photos/1/original.JPG');
+                                ^
+error: expect(received).toBe(expected)
+
+Expected: "https://inaturalist-open-data.s3.amazonaws.com/photos/1/original.JPG"
+Received: "https://inaturalist-open-data.s3.amazonaws.com/photos/171699396/original.jpeg"
+
+      at <anonymous> (/Users/eronsalling/Developer/ESTech/science-shorts/src/modules/providers/media.test.ts:345:27)
+(fail) inaturalist > builds the local data from the export files and searches it by name [809.31ms]
+
+src/mastra/review/__tests__/create-review-step.test.ts:
+
+# Unhandled error between tests
+-------------------------------
+error: Cannot find module './create-review-step' from '/Users/eronsalling/Developer/ESTech/science-shorts/src/mastra/review/__tests__/create-review-step.test.ts'
+-------------------------------
+
+
+src/mastra/review/__tests__/review-routes.test.ts:
+
+# Unhandled error between tests
+-------------------------------
+error: Cannot find module './review-routes' from '/Users/eronsalling/Developer/ESTech/science-shorts/src/mastra/review/__tests__/review-routes.test.ts'
+-------------------------------
+
+
+ 114 pass
+ 4 fail
+ 2 errors
+ 343 expect() calls
+Ran 118 tests across 20 files. [6.32s]
+error: script "test" exited with code 1

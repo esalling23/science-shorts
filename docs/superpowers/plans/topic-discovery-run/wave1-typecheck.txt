@@ -1,0 +1,188 @@
+$ tsc --noEmit
+scripts/check-context-claude.ts(11,10): error TS2724: '"@eeeron/core/context"' has no exported member named 'defineContextModule'. Did you mean 'ContextModule'?
+src/mastra/agents/define-agent.ts(46,91): error TS2419: Types of construct signatures are incompatible.
+  Type 'new <TServers extends MCPClientServers<TServers> = MCPServerMap>(args: MCPClientOptions<NoInfer<TServers>>) => MCPClient<TServers>' is not assignable to type 'new <TServers extends MCPClientServers<TServers> = MCPServerMap>(args: MCPClientOptions<NoInfer<TServers>>) => MCPClient<TServers>'.
+    Type 'import("/Users/eronsalling/Developer/ESTech/science-shorts/node_modules/@mastra/mcp/dist/client/configuration").MCPClient<TServers>' is not assignable to type 'import("/Users/eronsalling/Developer/ESTech/packages/node_modules/.bun/@mastra+mcp@2.13.0+f068a7fba0fb173b/node_modules/@mastra/mcp/dist/client/configuration").MCPClient<TServers>'.
+      Types have separate declarations of a private property 'serverConfigs'.
+src/mastra/review/__tests__/create-review-step.test.ts(8,34): error TS2307: Cannot find module './create-review-step' or its corresponding type declarations.
+src/mastra/review/__tests__/create-review-step.test.ts(18,15): error TS7006: Parameter 'draft' implicitly has an 'any' type.
+src/mastra/review/__tests__/create-review-step.test.ts(19,20): error TS7006: Parameter 'draft' implicitly has an 'any' type.
+src/mastra/review/__tests__/create-review-step.test.ts(20,18): error TS7006: Parameter 'draft' implicitly has an 'any' type.
+src/mastra/review/__tests__/create-review-step.test.ts(20,25): error TS7006: Parameter 'edits' implicitly has an 'any' type.
+src/mastra/review/__tests__/create-review-step.test.ts(24,22): error TS7006: Parameter '_draft' implicitly has an 'any' type.
+src/mastra/review/__tests__/create-review-step.test.ts(24,30): error TS7006: Parameter 'notes' implicitly has an 'any' type.
+src/mastra/review/__tests__/create-review-step.test.ts(91,17): error TS7006: Parameter 'draft' implicitly has an 'any' type.
+src/mastra/review/__tests__/create-review-step.test.ts(92,20): error TS7006: Parameter 'draft' implicitly has an 'any' type.
+src/mastra/review/__tests__/create-review-step.test.ts(93,30): error TS7006: Parameter 'draft' implicitly has an 'any' type.
+src/mastra/review/__tests__/create-review-step.test.ts(93,39): error TS7031: Binding element 'notes' implicitly has an 'any' type.
+src/mastra/review/__tests__/create-review-step.test.ts(105,126): error TS2345: Argument of type 'Step<"revise-draft", unknown, { dir: string; title: string; body: string; drafts: number; feedback?: string | undefined; }, { dir: string; title: string; body: string; drafts: number; feedback?: string | undefined; }, unknown, unknown, DefaultEngineType, unknown>' is not assignable to parameter of type 'Step<"revise-draft", unknown, unknown, { dir: string; title: string; body: string; drafts: number; feedback?: string | undefined; }, any, any, DefaultEngineType, any>'.
+  Types of property 'execute' are incompatible.
+    Type 'ExecuteFunction<unknown, { dir: string; title: string; body: string; drafts: number; feedback?: string | undefined; }, { dir: string; title: string; body: string; drafts: number; feedback?: string | undefined; }, unknown, unknown, DefaultEngineType, unknown>' is not assignable to type 'ExecuteFunction<unknown, unknown, { dir: string; title: string; body: string; drafts: number; feedback?: string | undefined; }, any, any, DefaultEngineType, any>'.
+      Types of parameters 'params' and 'params' are incompatible.
+        Type 'ExecuteFunctionParams<unknown, unknown, { dir: string; title: string; body: string; drafts: number; feedback?: string | undefined; }, any, any, DefaultEngineType, any>' is not assignable to type 'ExecuteFunctionParams<unknown, { dir: string; title: string; body: string; drafts: number; feedback?: string | undefined; }, { dir: string; title: string; body: string; drafts: number; feedback?: string | undefined; }, unknown, unknown, DefaultEngineType, unknown>'.
+          Type 'ExecuteFunctionParams<unknown, unknown, { dir: string; title: string; body: string; drafts: number; feedback?: string | undefined; }, any, any, DefaultEngineType, any>' is not assignable to type '{ runId: string; resourceId?: string | undefined; workflowId: string; mastra: Mastra<Record<string, Agent<any, ToolsInput, undefined, any, AgentEditorConfig | undefined>>, ... 11 more ..., Record<...>>; ... 24 more ...; [STREAM_FORMAT_SYMBOL]: "legacy" | ... 1 more ... | undefined; }'.
+            Types of property 'inputData' are incompatible.
+              Type 'unknown' is not assignable to type '{ dir: string; title: string; body: string; drafts: number; feedback?: string | undefined; }'.
+src/mastra/review/__tests__/review-routes.test.ts(2,36): error TS2307: Cannot find module './create-review-step' or its corresponding type declarations.
+src/mastra/review/__tests__/review-routes.test.ts(3,48): error TS2307: Cannot find module './review-routes' or its corresponding type declarations.
+src/mastra/review/review-routes.ts(177,26): error TS2339: Property 'audioPath' does not exist on type '{ id: string; title: string; imageUrl?: string | undefined; videoUrl?: string | undefined; previewPath?: string | undefined; href?: string | undefined; note?: string | undefined; }'.
+src/mastra/review/review-routes.ts(177,85): error TS2339: Property 'audioPath' does not exist on type '{ id: string; title: string; imageUrl?: string | undefined; videoUrl?: string | undefined; previewPath?: string | undefined; href?: string | undefined; note?: string | undefined; }'.
+src/mastra/tools/module-tools.test.ts(15,7): error TS2322: Type '"write"' is not assignable to type 'ActionKind'.
+src/mastra/tools/module-tools.ts(18,5): error TS2322: Type 'Schema | undefined' is not assignable to type 'SchemaLike'.
+  Type 'StandardSchema<unknown, unknown>' is not assignable to type 'SchemaLike'.
+    Type 'StandardSchema<unknown, unknown>' is not assignable to type 'StandardSchemaWithJSON<any, any>'.
+      Type 'StandardSchema<unknown, unknown>' is not assignable to type 'StandardJSONSchemaV1<any, any>'.
+        The types of '"~standard".jsonSchema' are incompatible between these types.
+          Type '{ input(options: { target: "draft-2020-12"; }): JsonSchema; } | undefined' is not assignable to type 'Converter'.
+            Type 'undefined' is not assignable to type 'Converter'.
+src/mastra/workflows/feedback-loop/enabled.ts(16,9): error TS2345: Argument of type 'Step<"suggest-topics", unknown, { videos: { videoId: string; title: string; publishedAt: string; views: number; likes: number; commentCount: number; comments: { text: string; likes: number; }[]; }[]; coveredTopics: string[]; }, ... 4 more ..., unknown>' is not assignable to parameter of type 'Step<"suggest-topics", unknown, { videos: unknown; coveredTopics: string[]; }, { ideas: { topic: string; angle: string; reason: string; priority: number; }[]; }, any, any, DefaultEngineType, any>'.
+  Types of property 'execute' are incompatible.
+    Type 'ExecuteFunction<unknown, { videos: { videoId: string; title: string; publishedAt: string; views: number; likes: number; commentCount: number; comments: { text: string; likes: number; }[]; }[]; coveredTopics: string[]; }, { ideas: { ...; }[]; }, unknown, unknown, DefaultEngineType, unknown>' is not assignable to type 'ExecuteFunction<unknown, { videos: unknown; coveredTopics: string[]; }, { ideas: { topic: string; angle: string; reason: string; priority: number; }[]; }, any, any, DefaultEngineType, any>'.
+      Types of parameters 'params' and 'params' are incompatible.
+        Type 'ExecuteFunctionParams<unknown, { videos: unknown; coveredTopics: string[]; }, { ideas: { topic: string; angle: string; reason: string; priority: number; }[]; }, any, any, DefaultEngineType, any>' is not assignable to type 'ExecuteFunctionParams<unknown, { videos: { videoId: string; title: string; publishedAt: string; views: number; likes: number; commentCount: number; comments: { text: string; likes: number; }[]; }[]; coveredTopics: string[]; }, { ideas: { ...; }[]; }, unknown, unknown, DefaultEngineType, unknown>'.
+          Type 'ExecuteFunctionParams<unknown, { videos: unknown; coveredTopics: string[]; }, { ideas: { topic: string; angle: string; reason: string; priority: number; }[]; }, any, any, DefaultEngineType, any>' is not assignable to type '{ runId: string; resourceId?: string | undefined; workflowId: string; mastra: Mastra<Record<string, Agent<any, ToolsInput, undefined, any, AgentEditorConfig | undefined>>, ... 11 more ..., Record<...>>; ... 24 more ...; [STREAM_FORMAT_SYMBOL]: "legacy" | ... 1 more ... | undefined; }'.
+            The types of 'inputData.videos' are incompatible between these types.
+              Type 'unknown' is not assignable to type '{ videoId: string; title: string; publishedAt: string; views: number; likes: number; commentCount: number; comments: { text: string; likes: number; }[]; }[]'.
+src/mastra/workflows/produce-short/media/previews.ts(30,13): error TS2571: Object is of type 'unknown'.
+src/mastra/workflows/produce-short/steps/10-publish.ts(17,3): error TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Type '({ inputData }: ExecuteFunctionParams<unknown, { ctx: { config: { content: { niche: string; audience: string; tone: string; language: string; }; format: { durationSeconds: number; aspectRatio: "9:16" | "16:9" | "1:1"; shortSide: number; fps: number; minShots: number; maxShots: number; }; ... 9 more ...; discovery: {...' is not assignable to type 'ExecuteFunction<unknown, { ctx: { config: { content: { niche: string; audience: string; tone: string; language: string; }; format: { durationSeconds: number; aspectRatio: "9:16" | "16:9" | "1:1"; shortSide: number; fps: number; minShots: number; maxShots: number; }; ... 9 more ...; discovery: { ...; }; }; topic: str...'.
+      Type 'Promise<{ videoId: unknown; url: string; title: string; }>' is not assignable to type 'Promise<InnerOutput | { videoId: string; url: string; title: string; }>'.
+        Type '{ videoId: unknown; url: string; title: string; }' is not assignable to type 'InnerOutput | { videoId: string; url: string; title: string; }'.
+          Type '{ videoId: unknown; url: string; title: string; }' is not assignable to type '{ videoId: string; url: string; title: string; }'.
+            Types of property 'videoId' are incompatible.
+              Type 'unknown' is not assignable to type 'string'.
+src/mastra/workflows/produce-short/steps/10-publish.ts(37,7): error TS2322: Type 'unknown' is not assignable to type 'string'.
+src/mastra/workflows/produce-short/steps/6-generate-narration.ts(19,3): error TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Type '({ inputData }: ExecuteFunctionParams<unknown, { ctx: { config: { content: { niche: string; audience: string; tone: string; language: string; }; format: { durationSeconds: number; aspectRatio: "9:16" | "16:9" | "1:1"; shortSide: number; fps: number; minShots: number; maxShots: number; }; ... 9 more ...; discovery: {...' is not assignable to type 'ExecuteFunction<unknown, { ctx: { config: { content: { niche: string; audience: string; tone: string; language: string; }; format: { durationSeconds: number; aspectRatio: "9:16" | "16:9" | "1:1"; shortSide: number; fps: number; minShots: number; maxShots: number; }; ... 9 more ...; discovery: { ...; }; }; topic: str...'.
+      Type 'Promise<{ narration: { audioPath: string; durationSeconds: unknown; }; ctx: { config: { content: { niche: string; audience: string; tone: string; language: string; }; format: { durationSeconds: number; aspectRatio: "9:16" | ... 1 more ... | "1:1"; shortSide: number; fps: number; minShots: number; maxShots: number; }...' is not assignable to type 'Promise<InnerOutput | { ctx: { config: { content: { niche: string; audience: string; tone: string; language: string; }; format: { durationSeconds: number; aspectRatio: "9:16" | "16:9" | "1:1"; shortSide: number; fps: number; minShots: number; maxShots: number; }; ... 9 more ...; discovery: { ...; }; }; topic: string...'.
+        Type '{ narration: { audioPath: string; durationSeconds: unknown; }; ctx: { config: { content: { niche: string; audience: string; tone: string; language: string; }; format: { durationSeconds: number; aspectRatio: "9:16" | "16:9" | "1:1"; shortSide: number; fps: number; minShots: number; maxShots: number; }; ... 9 more ......' is not assignable to type 'InnerOutput | { ctx: { config: { content: { niche: string; audience: string; tone: string; language: string; }; format: { durationSeconds: number; aspectRatio: "9:16" | "16:9" | "1:1"; shortSide: number; fps: number; minShots: number; maxShots: number; }; ... 9 more ...; discovery: { ...; }; }; topic: string; workDi...'.
+          Type '{ narration: { audioPath: string; durationSeconds: unknown; }; ctx: { config: { content: { niche: string; audience: string; tone: string; language: string; }; format: { durationSeconds: number; aspectRatio: "9:16" | "16:9" | "1:1"; shortSide: number; fps: number; minShots: number; maxShots: number; }; ... 9 more ......' is not assignable to type '{ ctx: { config: { content: { niche: string; audience: string; tone: string; language: string; }; format: { durationSeconds: number; aspectRatio: "9:16" | "16:9" | "1:1"; shortSide: number; fps: number; minShots: number; maxShots: number; }; ... 9 more ...; discovery: { ...; }; }; topic: string; workDir: string; lea...'.
+            The types of 'narration.durationSeconds' are incompatible between these types.
+              Type 'unknown' is not assignable to type 'number'.
+src/mastra/workflows/produce-short/steps/6b-generate-music.ts(79,19): error TS18046: 'samples' is of type 'unknown'.
+src/mastra/workflows/produce-short/steps/6b-generate-music.ts(83,9): error TS2322: Type 'unknown' is not assignable to type '{ id: string; path: string; prompt: string; tags: string[]; modelId: string; durationSeconds: number; songId?: string | undefined; seed?: number | undefined; }[]'.
+src/mastra/workflows/produce-short/steps/6b-generate-music.ts(84,25): error TS18046: 'samples' is of type 'unknown'.
+src/mastra/workflows/produce-short/steps/6b-generate-music.ts(84,38): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/mastra/workflows/produce-short/steps/6b-generate-music.ts(106,40): error TS2488: Type 'unknown' must have a '[Symbol.iterator]()' method that returns an iterator.
+src/mastra/workflows/produce-short/steps/6b-generate-music.ts(107,25): error TS18046: 'round' is of type 'unknown'.
+src/mastra/workflows/produce-short/steps/6b-generate-music.ts(107,36): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/mastra/workflows/produce-short/steps/6b-generate-music.ts(108,44): error TS18046: 'round' is of type 'unknown'.
+src/mastra/workflows/produce-short/steps/6b-generate-music.ts(108,63): error TS18046: 'round' is of type 'unknown'.
+src/mastra/workflows/produce-short/steps/6c-review-music.ts(39,10): error TS18046: 'tracks' is of type 'unknown'.
+src/mastra/workflows/produce-short/steps/6c-review-music.ts(128,86): error TS18046: 'saved' is of type 'unknown'.
+src/mastra/workflows/produce-short/steps/6c-review-music.ts(128,97): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/mastra/workflows/produce-short/steps/8-render-video.ts(23,3): error TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Type '({ inputData }: ExecuteFunctionParams<unknown, { ctx: { config: { content: { niche: string; audience: string; tone: string; language: string; }; format: { durationSeconds: number; aspectRatio: "9:16" | "16:9" | "1:1"; shortSide: number; fps: number; minShots: number; maxShots: number; }; ... 9 more ...; discovery: {...' is not assignable to type 'ExecuteFunction<unknown, { ctx: { config: { content: { niche: string; audience: string; tone: string; language: string; }; format: { durationSeconds: number; aspectRatio: "9:16" | "16:9" | "1:1"; shortSide: number; fps: number; minShots: number; maxShots: number; }; ... 9 more ...; discovery: { ...; }; }; topic: str...'.
+      Type 'Promise<{ render: { videoPath: unknown; durationSeconds: number; }; ctx: { config: { content: { niche: string; audience: string; tone: string; language: string; }; format: { durationSeconds: number; aspectRatio: "9:16" | "16:9" | "1:1"; shortSide: number; fps: number; minShots: number; maxShots: number; }; ... 9 mor...' is not assignable to type 'Promise<InnerOutput | { ctx: { config: { content: { niche: string; audience: string; tone: string; language: string; }; format: { durationSeconds: number; aspectRatio: "9:16" | "16:9" | "1:1"; shortSide: number; fps: number; minShots: number; maxShots: number; }; ... 9 more ...; discovery: { ...; }; }; topic: string...'.
+        Type '{ render: { videoPath: unknown; durationSeconds: number; }; ctx: { config: { content: { niche: string; audience: string; tone: string; language: string; }; format: { durationSeconds: number; aspectRatio: "9:16" | "16:9" | "1:1"; shortSide: number; fps: number; minShots: number; maxShots: number; }; ... 9 more ...; d...' is not assignable to type 'InnerOutput | { ctx: { config: { content: { niche: string; audience: string; tone: string; language: string; }; format: { durationSeconds: number; aspectRatio: "9:16" | "16:9" | "1:1"; shortSide: number; fps: number; minShots: number; maxShots: number; }; ... 9 more ...; discovery: { ...; }; }; topic: string; workDi...'.
+          Type '{ render: { videoPath: unknown; durationSeconds: number; }; ctx: { config: { content: { niche: string; audience: string; tone: string; language: string; }; format: { durationSeconds: number; aspectRatio: "9:16" | "16:9" | "1:1"; shortSide: number; fps: number; minShots: number; maxShots: number; }; ... 9 more ...; d...' is not assignable to type '{ ctx: { config: { content: { niche: string; audience: string; tone: string; language: string; }; format: { durationSeconds: number; aspectRatio: "9:16" | "16:9" | "1:1"; shortSide: number; fps: number; minShots: number; maxShots: number; }; ... 9 more ...; discovery: { ...; }; }; topic: string; workDir: string; lea...'.
+            The types of 'render.videoPath' are incompatible between these types.
+              Type 'unknown' is not assignable to type 'string'.
+src/mastra/workflows/produce-short/steps/8-render-video.ts(44,57): error TS2345: Argument of type 'unknown' is not assignable to parameter of type 'string | ArrayBufferView<ArrayBufferLike> | Iterable<string | ArrayBufferView<ArrayBufferLike>> | AsyncIterable<...>'.
+src/modules/captions/module.ts(25,7): error TS2322: Type '"read"' is not assignable to type 'ActionKind'.
+src/modules/music/module.ts(20,7): error TS2322: Type '"write"' is not assignable to type 'ActionKind'.
+src/modules/music/module.ts(48,7): error TS2322: Type '"write"' is not assignable to type 'ActionKind'.
+src/modules/music/module.ts(56,7): error TS2322: Type '"read"' is not assignable to type 'ActionKind'.
+src/modules/narration/module.ts(17,7): error TS2322: Type '"write"' is not assignable to type 'ActionKind'.
+src/modules/providers/media.test.ts(86,66): error TS2345: Argument of type '{ limit: number; query: "octopus"; orientation: "portrait"; preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(104,67): error TS2345: Argument of type '{ readonly query: "octopus"; readonly limit: 4; readonly orientation: "portrait"; readonly preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(113,65): error TS2345: Argument of type '{ readonly query: "octopus"; readonly limit: 4; readonly orientation: "portrait"; readonly preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(116,32): error TS2345: Argument of type '{ query: string; limit: 4; orientation: "portrait"; preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(119,32): error TS2345: Argument of type '{ readonly query: "octopus"; readonly limit: 4; readonly orientation: "portrait"; readonly preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(126,59): error TS2345: Argument of type '{ readonly query: "octopus"; readonly limit: 4; readonly orientation: "portrait"; readonly preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(127,94): error TS2345: Argument of type '{ readonly query: "octopus"; readonly limit: 4; readonly orientation: "portrait"; readonly preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(134,24): error TS2345: Argument of type '{ readonly query: "octopus"; readonly limit: 4; readonly orientation: "portrait"; readonly preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(136,24): error TS2345: Argument of type '{ readonly query: "octopus"; readonly limit: 4; readonly orientation: "portrait"; readonly preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(139,70): error TS2345: Argument of type '{ readonly query: "octopus"; readonly limit: 4; readonly orientation: "portrait"; readonly preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(146,63): error TS2345: Argument of type '{ readonly query: "octopus"; readonly limit: 4; readonly orientation: "portrait"; readonly preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(149,56): error TS2345: Argument of type '{ readonly query: "octopus"; readonly limit: 4; readonly orientation: "portrait"; readonly preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(150,84): error TS2345: Argument of type '{ readonly query: "octopus"; readonly limit: 4; readonly orientation: "portrait"; readonly preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(156,76): error TS2345: Argument of type '{ readonly query: "octopus"; readonly limit: 4; readonly orientation: "portrait"; readonly preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(160,70): error TS2345: Argument of type '{ readonly query: "octopus"; readonly limit: 4; readonly orientation: "portrait"; readonly preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(174,54): error TS2345: Argument of type '{ readonly query: "octopus"; readonly limit: 4; readonly orientation: "portrait"; readonly preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(174,79): error TS2345: Argument of type '{ query: string; limit: 4; orientation: "portrait"; preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(183,40): error TS2345: Argument of type '{ readonly query: "octopus"; readonly limit: 4; readonly orientation: "portrait"; readonly preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(183,65): error TS2345: Argument of type '{ readonly query: "octopus"; readonly limit: 4; readonly orientation: "portrait"; readonly preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(202,64): error TS2345: Argument of type '{ readonly query: "octopus"; readonly limit: 4; readonly orientation: "portrait"; readonly preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(216,52): error TS2345: Argument of type '{ readonly query: "octopus"; readonly limit: 4; readonly orientation: "portrait"; readonly preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(228,34): error TS2345: Argument of type '{ readonly query: "octopus"; readonly limit: 4; readonly orientation: "portrait"; readonly preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(231,34): error TS2345: Argument of type '{ limit: number; query: "octopus"; orientation: "portrait"; preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(244,67): error TS2345: Argument of type '{ readonly query: "octopus"; readonly limit: 4; readonly orientation: "portrait"; readonly preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(258,66): error TS2345: Argument of type '{ readonly query: "octopus"; readonly limit: 4; readonly orientation: "portrait"; readonly preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(272,57): error TS2345: Argument of type '{ readonly query: "octopus"; readonly limit: 4; readonly orientation: "portrait"; readonly preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(282,52): error TS2554: Expected 1 arguments, but got 2.
+src/modules/providers/media.test.ts(282,99): error TS2345: Argument of type '{ readonly query: "octopus"; readonly limit: 4; readonly orientation: "portrait"; readonly preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(294,59): error TS2554: Expected 1 arguments, but got 2.
+src/modules/providers/media.test.ts(294,106): error TS2345: Argument of type '{ organism: string; query: "octopus"; limit: 4; orientation: "portrait"; preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/providers/media.test.ts(343,59): error TS2554: Expected 1 arguments, but got 2.
+src/modules/providers/media.test.ts(343,75): error TS2345: Argument of type '{ organism: string; query: "octopus"; limit: 4; orientation: "portrait"; preferVideo: true; }' is not assignable to parameter of type 'MediaSearchOptions'.
+  Types of property 'orientation' are incompatible.
+    Type '"portrait"' is not assignable to type 'Orientation'.
+src/modules/review/module.ts(15,7): error TS2322: Type '"write"' is not assignable to type 'ActionKind'.
+src/modules/video/module.ts(25,7): error TS2322: Type '"read"' is not assignable to type 'ActionKind'.
+src/modules/video/module.ts(32,7): error TS2322: Type '"write"' is not assignable to type 'ActionKind'.
+src/modules/video/module.ts(39,7): error TS2322: Type '"write"' is not assignable to type 'ActionKind'.
+src/modules/video/module.ts(53,7): error TS2322: Type '"write"' is not assignable to type 'ActionKind'.
+src/modules/video/module.ts(71,7): error TS2322: Type '"write"' is not assignable to type 'ActionKind'.
+src/modules/video/module.ts(83,7): error TS2322: Type '"write"' is not assignable to type 'ActionKind'.
+src/modules/youtube/module.ts(16,7): error TS2322: Type '"write"' is not assignable to type 'ActionKind'.
+src/modules/youtube/module.ts(33,7): error TS2322: Type '"read"' is not assignable to type 'ActionKind'.

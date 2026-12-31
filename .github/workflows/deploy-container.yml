@@ -1,0 +1,178 @@
+# Builds GPU job images and deploys them with the Terraform code in infra/.
+# 1. For each job, tag the image with the git tree hash of its container folder, so the same source always gets the same tag.
+# 2. Build and push the image on the runner only when the registry does not have that tag yet.
+#    Unchanged layers come from a build cache in the registry, so a change to the Python script rebuilds only the last layers.
+# 3. Run terraform plan once for all jobs. Terraform deploys the newest image of each job, so a new image shows as a change.
+# 4. Apply only when the plan has changes.
+name: Deploy container
+
+on:
+  workflow_call:
+    inputs:
+      jobs:
+        description: 'JSON array of jobs and their container folders, eg. [{"job": "voice", "dir": "infra/containers/voice-gen"}].'
+        type: string
+        required: true
+  workflow_dispatch:
+    inputs:
+      jobs:
+        description: 'JSON array of jobs and their container folders, eg. [{"job": "voice", "dir": "infra/containers/voice-gen"}].'
+        type: string
+        required: true
+
+permissions:
+  contents: read
+  id-token: write
+
+env:
+  PROJECT_ID: ${{ vars.GCP_PROJECT_ID }}
+  REGION: ${{ vars.GCP_REGION || 'us-central1' }}
+
+jobs:
+  build:
+    name: Build ${{ matrix.job }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJSON(inputs.jobs) }}
+    env:
+      JOB: ${{ matrix.job }}
+      CONTAINER_DIR: ${{ matrix.dir }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Find the image path and the source tag
+        id: image
+        run: |
+          set -euo pipefail
+          test -n "$PROJECT_ID" || { echo "::error::The GCP_PROJECT_ID variable is not set"; exit 1; }
+          test -f "$CONTAINER_DIR/Dockerfile" || { echo "::error::$CONTAINER_DIR has no Dockerfile"; exit 1; }
+          # This path must match image_path in infra/generation_job/main.tf.
+          {
+            echo "path=$REGION-docker.pkg.dev/$PROJECT_ID/$JOB/$JOB"
+            echo "tag=src-$(git rev-parse --short=12 "HEAD:$CONTAINER_DIR")"
+          } >> "$GITHUB_OUTPUT"
+
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.GCP_WORKLOAD_IDENTITY_PROVIDER }}
+          service_account: ${{ vars.GCP_DEPLOY_SERVICE_ACCOUNT }}
+
+      - uses: google-github-actions/setup-gcloud@v2
+
+      - name: Check the registry for the source tag
+        id: registry
+        env:
+          IMAGE: ${{ steps.image.outputs.path }}
+          TAG: ${{ steps.image.outputs.tag }}
+        run: |
+          set -euo pipefail
+          if ! gcloud artifacts repositories describe "$JOB" --project="$PROJECT_ID" --location="$REGION" >/dev/null 2>&1; then
+            echo "::error::The repository $JOB does not exist. Run terraform apply in infra/ once by hand, as infra/README.md says."
+            exit 1
+          fi
+          if gcloud artifacts docker images describe "$IMAGE:$TAG" --project="$PROJECT_ID" >/dev/null 2>&1; then
+            echo "The registry already has $IMAGE:$TAG, so the build is skipped."
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "exists=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      # The images contain several GB of PyTorch libraries and model weights, which do not fit in the runner's free disk space.
+      - name: Free disk space on the runner
+        if: steps.registry.outputs.exists != 'true'
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          docker system prune --all --force
+          df -h /
+
+      - name: Log Docker in to Artifact Registry
+        if: steps.registry.outputs.exists != 'true'
+        run: gcloud auth configure-docker "$REGION-docker.pkg.dev" --quiet
+
+      - uses: docker/setup-buildx-action@v3
+        if: steps.registry.outputs.exists != 'true'
+
+      - name: Build and push the image
+        if: steps.registry.outputs.exists != 'true'
+        uses: docker/build-push-action@v6
+        with:
+          context: ${{ matrix.dir }}
+          # Cloud Run GPUs run on x86_64 hosts.
+          platforms: linux/amd64
+          push: true
+          tags: ${{ steps.image.outputs.path }}:${{ steps.image.outputs.tag }}
+          # Without attestations the tag points to one image manifest, not to an index with an extra attestation manifest.
+          provenance: false
+          sbom: false
+          cache-from: type=registry,ref=${{ steps.image.outputs.path }}-buildcache:latest
+          cache-to: type=registry,ref=${{ steps.image.outputs.path }}-buildcache:latest,mode=max,image-manifest=true,oci-mediatypes=true
+
+  deploy:
+    name: Terraform apply
+    needs: build
+    # A failed build of one job must not block the deploy of the other jobs.
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    # Two applies at the same time would fight over the state lock.
+    concurrency:
+      group: terraform-infra
+      cancel-in-progress: false
+    defaults:
+      run:
+        working-directory: infra
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.GCP_WORKLOAD_IDENTITY_PROVIDER }}
+          service_account: ${{ vars.GCP_DEPLOY_SERVICE_ACCOUNT }}
+
+      # Terraform runs gcloud to find the newest image of each job.
+      - uses: google-github-actions/setup-gcloud@v2
+
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "^1.9.0"
+          # The wrapper adds text to stdout and changes exit codes, which breaks -detailed-exitcode.
+          terraform_wrapper: false
+
+      - name: Set the Terraform variables
+        env:
+          INVOKER_MEMBERS: ${{ secrets.TF_INVOKER_MEMBERS }}
+          ALERT_EMAIL: ${{ vars.TF_ALERT_EMAIL }}
+        run: |
+          set -euo pipefail
+          # terraform.tfvars is not in git. An empty invoker list would remove the pipeline's access to the jobs.
+          test -n "$INVOKER_MEMBERS" || { echo "::error::The TF_INVOKER_MEMBERS secret is not set"; exit 1; }
+          test -n "$PROJECT_ID" || { echo "::error::The GCP_PROJECT_ID variable is not set"; exit 1; }
+          {
+            echo "TF_VAR_project_id=$PROJECT_ID"
+            echo "TF_VAR_region=$REGION"
+            echo "TF_VAR_invoker_members=$INVOKER_MEMBERS"
+            # An unset alert_email must stay null. An empty string would create a channel with no address.
+            if [ -n "$ALERT_EMAIL" ]; then echo "TF_VAR_alert_email=$ALERT_EMAIL"; fi
+          } >> "$GITHUB_ENV"
+
+      - name: Terraform init
+        run: terraform init -input=false -backend-config="bucket=${{ vars.TF_STATE_BUCKET }}"
+
+      - name: Terraform plan
+        id: plan
+        run: |
+          set +e
+          terraform plan -input=false -detailed-exitcode -out=plan.tfplan
+          code=$?
+          set -e
+          # Exit code 0 means no changes, 2 means changes, and anything else is an error.
+          case "$code" in
+            0) echo "Nothing changed, so the apply is skipped."; echo "changed=false" >> "$GITHUB_OUTPUT" ;;
+            2) echo "changed=true" >> "$GITHUB_OUTPUT" ;;
+            *) exit "$code" ;;
+          esac
+
+      - name: Terraform apply
+        if: steps.plan.outputs.changed == 'true'
+        run: terraform apply -input=false plan.tfplan

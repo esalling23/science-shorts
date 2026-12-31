@@ -1,0 +1,24 @@
+# General CI.
+# Builds the GPU job images and applies the Terraform code in infra/ through deploy-container.yml.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  deploy-containers:
+    uses: ./.github/workflows/deploy-container.yml
+    with:
+      # Each job key in infra/jobs.auto.tfvars with the folder of its container.
+      jobs: >-
+        [
+          {"job": "voice", "dir": "infra/containers/voice-gen"},
+          {"job": "music", "dir": "infra/containers/music-gen"}
+        ]
+    secrets: inherit

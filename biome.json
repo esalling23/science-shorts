@@ -1,0 +1,12 @@
+{
+  "extends": ["@eeeron/core/biome.json"],
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "recommended",
+      "complexity": {
+        "useArrowFunction": "error"
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+    <channel>
+                    <title>Phys.org - latest science and technology news stories</title>
+            <link>https://phys.org/</link>
+            <language>en-us</language>
+            <description>Phys.org internet news portal provides the latest news on science including: Physics, Nanotechnology, Life Sciences, Space Science, Earth Science, Environment, Health and Medicine.</description>
+
+                            <item>
+                    <title>JWST spots &#039;The Bazaar,&#039; a group of early galaxies taking shape as a galaxy cluster core</title>
+                    <description>Astronomers have found a compact group of five galaxies at redshift 3.74, nicknamed &quot;The Bazaar.&quot; Just 1.7 billion years after the Big Bang, this group appears to be assembling into a brightest cluster galaxy (BCG). Observed with the James Webb Space Telescope (JWST), the system contains a massive central galaxy and several close companions, including a gas-rich merging galaxy hosting an active black hole. The discovery paper was posted to the arXiv preprint server on Dec. 8.</description>
+                    <link>https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html</link>
+                    <category>Galaxies &amp; Cosmology</category>                    <pubDate>Thu, 24 Dec 2026 15:20:05 EST</pubDate>
+                    <guid isPermaLink="false">news717151087</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/jwst-spots-the-bazaar.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Custom protein scaffolds guide crystal growth with atomic precision</title>
+                    <description>Researchers at the UW Medicine Institute for Protein Design have taken a major step toward programming the assembly of inorganic materials: They&#039;ve created proteins that can guide the growth of minerals and do so with atomic-level precision.</description>
+                    <link>https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html</link>
+                    <category>Materials Science</category>                    <pubDate>Thu, 24 Dec 2026 14:00:05 EST</pubDate>
+                    <guid isPermaLink="false">news717258479</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/protein-scaffolds-hera.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>Europe&#039;s love‑hate relationship with foie gras and why it&#039;s still on the Christmas menu</title>
+                    <description>Most French people eat foie gras, but for many, the once-revered delicacy comes with a side of doubt. Our research, published in the European Management Review, shows that the controversy is not just about the product itself but also about how the industry represents it.</description>
+                    <link>https://phys.org/news/2026-12-europe-lovehate-relationship-foie-gras.html</link>
+                    <category>Economics &amp; Business</category>                    <pubDate>Thu, 24 Dec 2026 13:00:04 EST</pubDate>
+                    <guid isPermaLink="false">news717169078</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/foie-gras.jpg" width="90" height="90" />
+                                    </item>
+                            <item>
+                    <title>How a parasite rewrites the rules of protein production</title>
+                    <description>The molecular machinery that cells use to make proteins is remarkably similar across living organisms. Yet researchers at Whitehead Institute have found that a single-celled parasite regulates protein production quite differently from human cells, revealing a previously unrecognized way organisms control gene expression.</description>
+                    <link>https://phys.org/news/2026-12-parasite-rewrites-protein-production.html</link>
+                    <category>Cell &amp; Molecular Biology</category>                    <pubDate>Thu, 24 Dec 2026 13:00:02 EST</pubDate>
+                    <guid isPermaLink="false">news717335604</guid>
+                                            <media:thumbnail url="https://scx1.b-cdn.net/csz/news/tmb/2026/how-a-parasite-rewrite.jpg" width="90" height="90" />
+                                    </item>
+                        </channel>
+</rss>

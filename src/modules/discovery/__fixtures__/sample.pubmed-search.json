@@ -1,0 +1,23 @@
+{
+  "header": {
+    "type": "esearch",
+    "version": "0.3"
+  },
+  "esearchresult": {
+    "count": "142",
+    "retmax": "3",
+    "retstart": "0",
+    "idlist": [
+      "43240042",
+      "43019330",
+      "43171515"
+    ],
+    "translationset": [
+      {
+        "from": "astronomy",
+        "to": "\"astronomy\"[MeSH Terms] OR \"astronomy\"[All Fields]"
+      }
+    ],
+    "querytranslation": "(\"astronomy\"[MeSH Terms] OR \"astronomy\"[All Fields]) AND 2026/12/11:2026/12/25[Date - Publication]"
+  }
+}
